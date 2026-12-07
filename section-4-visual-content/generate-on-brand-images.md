@@ -1,78 +1,75 @@
 # Generate On-Brand Images
 
-Your Brand DNA controls the visual identity of every image Brande.ai creates. When you generate images, the AI inherits your brand's color palette, visual style, and composition preferences—ensuring consistency without manual tweaking.
+Brande.ai can generate images alongside your written content. What an image looks like depends on the content it illustrates and on the instructions you give.
 
 ![Generate On-Brand Images — Brande.ai](./images/include-images.jpg)
 
-## How image generation uses Brand DNA
+## What shapes your images
 
-When you create content with Brande.ai, your Brand DNA is the foundation for all visual assets. The system automatically applies your brand's established visual language to generated images, so every asset feels like it belongs to your brand. This means:
+- **Your content.** Brande.ai writes a description for each image based on what the piece is about.
+- **Your Image Instructions.** Style, colours, subject and composition that you describe in your own words.
 
-- Colors and visual style are locked in from your brand profile
-- Generated images match existing brand materials
-- No post-production color correction needed
-- Consistency across all projects
+Your brand logo, the files in your Brand Asset Vault and your brand profile are **not** applied to images automatically. If you want your brand colours or a particular visual style, describe them in Image Instructions.
 
-## Enable image generation for a project
+## Which templates support images
 
-When you create or customize a project, the variable dialog (the modal that collects template inputs) shows an **Include images** checkbox and, when ticked, an **Image Instructions** textarea. When enabled:
+- LinkedIn Post
+- Instagram Post
+- Instagram Carousel
+- Facebook Post
+- Facebook Thread Post
+- Long Form Content
 
-1. Brande.ai generates images alongside your written content
-2. The image model is chosen for you behind the scenes (Brande.ai uses Flux Schnell by default and may swap in Recraft V3, Ideogram v3 Turbo, or Seedream 3 depending on the template)
-3. Each image inherits your Brand DNA automatically
-4. Images appear inline in the editor as image blocks as content is generated
+To turn images on, see [Include Images When Generating Content](/section-3-creating-content/include-images).
 
-## When to use image generation
+## Write effective Image Instructions
 
-Use "Include images" when:
+Be specific. Describe what you want to see, not only how it should feel.
 
-- You need visual content for social media posts (Instagram, LinkedIn, Twitter/X)
-- You're creating blog posts or web content that require hero images
-- You want cohesive branded materials without hiring a designer
-- You're working on a campaign that needs multiple themed visuals
+**Style**
 
-Skip image generation if:
+- "Bright, airy photography with natural sunlight and soft shadows"
+- "Minimalist flat illustration with geometric shapes"
+- "Watercolour illustration with organic, flowing elements"
 
-- You have existing photography or custom graphics to use
-- Your brand relies on specific real-world imagery (e.g., product photography)
-- Platform limits don't support images (check content calendar settings)
+**Colour**
 
-## Customize image style using plain English
+- "Navy and cream, with a small amount of gold"
+- "Muted earth tones"
 
-You can describe your desired visual style in natural language. The **Image Instructions** textarea appears under **Include images** in the variable dialog. The placeholder reads: _"Describe what kind of images you'd like to generate. For example you can ask to generate image in specific styles, colors, themes, etc. Be as descriptive as possible. If left empty, default image generation will be applied."_
+**Subject**
 
-Write descriptions like:
+- "A small team working around a table in a modern office"
+- "Close-up of hands typing on a laptop"
 
-- "Minimalist flat design with pastel colors and geometric shapes"
-- "Bold photography with strong shadows and dramatic lighting"
-- "Watercolor illustrations with organic, flowing elements"
-- "Corporate photography with professional models in office settings"
+**Composition**
 
-Brande.ai reads these instructions and applies them to all generated images alongside your Brand DNA. More specific instructions produce better results.
+- "Subject centred with plenty of empty space around it"
+- "Subject in the lower third of the frame"
 
-## Preview and use generated images
+Colour names and codes guide the result, but exact brand colours are not guaranteed.
 
-- Images display inline in the editor as image blocks
-- Drag an image to reorder or replace it inside the document
-- Captions on generated images are hidden by design — keep image context in the surrounding paragraph
-- There is no inline lightbox, crop tool, or one-click regenerate; to swap an image, delete the block and regenerate or upload a replacement
+::: tip Keep your images consistent
+Save the instructions that work for you, for example as a [snippet](/section-3-creating-content/create-manage-snippets) on plans that include snippets, and reuse them in each new project.
+:::
 
-## Image sizing
+## Change images after generation
 
-Brande.ai uses fixed model defaults for image dimensions — there is no per-generation size selector in the variable dialog. The only user-facing levers are the **Include images** checkbox and the **Image Instructions** textarea. If you need a specific aspect ratio or pixel size, mention it directly in your image instructions (for example, "square 1:1 composition" or "vertical mobile-friendly").
+Images appear as blocks inside your document. They don't have captions.
 
-## When images don't match your vision
+- **Ask for changes in chat.** For example: "Replace the first image with a photo of a workshop, using warmer light." On templates that support images, you can also ask for an image here if you didn't tick **Include images** at the start.
+- **Remove an image** by deleting its block, then save the project.
 
-If a generated image doesn't fit your brand:
+The Image Instructions field is only shown when you create the project, so use chat for later changes. The editor has no crop tool and no option to upload your own replacement image.
 
-1. Update your Brand DNA with more specific color or style guidance
-2. Revise the Image Instructions textarea to be more detailed
-3. Use custom content or external images instead
-4. Contact support if images consistently miss brand guidelines
+## Limits
+
+- Up to 10 images per generation.
+- Images are landscape (16:9). See [Image Sizes for Different Platforms](/section-4-visual-content/visual-content-platforms).
+- If an image can't be generated, it is left out of the document. Ask for it again in chat.
 
 ## Related Topics
 
-- [Maintain Visual Brand Consistency](/section-4-visual-content/maintain-visual-consistency)
-- [Understand Brand DNA](/section-1-getting-started/understand-brand-dna)
-- [Create Visual Content for Different Platforms](/section-4-visual-content/visual-content-platforms)
-- [Customize Project Settings](/section-4-visual-content/customize-image-style)
+- [Include Images When Generating Content](/section-3-creating-content/include-images)
+- [Image Sizes for Different Platforms](/section-4-visual-content/visual-content-platforms)
+- [Export Content to DOCX or PDF](/section-5-projects-organization/export-content)

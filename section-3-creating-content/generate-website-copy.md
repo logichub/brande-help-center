@@ -63,12 +63,6 @@ Restate your primary audience so the copy speaks directly to them. Example: "VP 
 **Brand Voice** (if available)
 Select which voice profile to use. The page copy will match that voice's tone and personality.
 
-**Include images** (optional)
-Check to generate hero images, feature icons, or section imagery to accompany the copy.
-
-**Image Instructions** (if enabled)
-Describe the visual style. Example: "Modern, minimal design. Use blues and grays. Show professionals collaborating, not generic stock photos."
-
 **Reference Material** (optional)
 Select existing content (brand guides, competitor websites, previous pages) to reference for tone, style, or structure.
 
@@ -133,11 +127,9 @@ The EditorJS format copies cleanly to most CMS platforms (Webflow, WordPress, et
 - Page Description: "This is our homepage. We want to establish credibility and move early-stage SaaS founders to a strategy call."
 - Key Features: "Monthly financial dashboards, Cap table management, Series A readiness planning"
 - Target Audience: "Technical founders at Series Seed to Series A SaaS companies"
-- Include images: Yes
-- Image Instructions: "Professional but approachable. Use muted blues and greens. Show diverse founders in modern office settings."
 
 **Result:**
-A complete homepage with hero section, three feature sections explaining your core offer, a customer testimonial, and clear CTA to book a call. Images accompany each major section.
+A complete homepage with hero section, three feature sections explaining your core offer, a customer testimonial, and clear CTA to book a call.
 
 **Refinement in chat:**
 - "Add a FAQ section addressing 'How much does this cost?'"
@@ -157,19 +149,15 @@ The more specific your target audience, the more pointed and resonant the copy. 
 **Tip 3: Use reference material for consistency**
 If you have an existing website page or brand guidelines, reference them so new copy matches your established voice.
 
-**Tip 4: Image instructions should be visual, not metaphorical**
-Instead of "inspiring," say "bright, energetic colors with people smiling." Instead of "professional," say "enterprise office environment, formal attire."
-
-**Tip 5: Export early for stakeholder feedback**
+**Tip 4: Export early for stakeholder feedback**
 Generate, export to PDF, get feedback from founders or marketing leads before refining further. Feedback often reveals what's working in messaging.
 
-**Tip 6: One page per project**
+**Tip 5: One page per project**
 Create separate projects for homepage, services page, and pricing page. Each project has its own revision history and status tracking.
 
 ## Related Topics
 
 - [Choose and Use Project Templates](/section-3-creating-content/choose-project-templates)
-- [Include Images When Generating Content](/section-3-creating-content/include-images)
 - [Edit, Refine, and Regenerate Content](/section-3-creating-content/edit-refine-regenerate)
 - [Create a New Content Project](/section-3-creating-content/create-new-project)
 - [Use Brand Voice Profiles in Projects](/section-3-creating-content/use-brand-voice-in-projects)
