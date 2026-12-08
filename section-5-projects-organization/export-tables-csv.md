@@ -36,17 +36,17 @@ The exported CSV contains:
 
 Example table in editor:
 ```
-Feature | Free Plan | Pro Plan
+Channel | Posts per week | Owner
 ------|---------|----------
-Projects | 10 | Unlimited
-Team Members | 2 | 10
+LinkedIn | 3 | Sam
+Newsletter | 1 | Priya
 ```
 
 Exports as CSV:
 ```
-Feature,Free Plan,Pro Plan
-Projects,10,Unlimited
-Team Members,2,10
+Channel,Posts per week,Owner
+LinkedIn,3,Sam
+Newsletter,1,Priya
 ```
 
 ## When to export tables

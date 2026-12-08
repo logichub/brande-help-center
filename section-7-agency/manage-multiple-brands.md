@@ -87,12 +87,12 @@ When you switch to a brand, all Account sidebar options apply to _that brand onl
 - **Content Reference** — Add examples and assets for that brand
 - **Snippets** — Create reusable text blocks for that brand
 - **Custom Fields** — Configure project metadata for that brand
+- **API Keys** — Keys belong to the brand you create them in
+- **Checklist Templates** — Templates belong to one brand (Agency plan)
 
-Global workspace settings that apply across all brands:
+Settings that apply across all brands:
 
 - **My Plan** — Your subscription level (shared across all brands)
-- **API Keys** — Workspace-level API keys (not brand-specific)
-- **Checklist Templates** — Reusable across all brands
 
 ## Content Calendar Across Brands
 

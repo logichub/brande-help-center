@@ -115,18 +115,11 @@ Checklists do **not** hard-block project status transitions in Brande.ai today. 
 
 ## Plan Gating: Checklist Templates
 
-Checklist Templates are gated behind plan levels.
+Checklist Templates are available on the **Agency** plan only.
 
-- **Free Plan** — No checklist templates
-- **Starter Plan** — Limited templates (e.g., 3 templates)
-- **Pro Plan** — Expanded templates (e.g., 10 templates)
-- **Agency Plan** — Unlimited checklist templates
+On the Creator and Growth plans, the Checklist Templates page shows a **Premium Feature** card ("Upgrade your plan to unlock this feature and more") with an **Upgrade Now** button, and the project Tasks dialog shows "Upgrade your plan to use checklist templates".
 
 Check your plan: Account sidebar > **My Plan**
-
-If you need more templates than your plan allows, you see: "Premium Feature: Upgrade your plan to unlock additional checklist templates"
-
-Click **Upgrade Now** to access unlimited templates.
 
 ## Edit Existing Checklists
 

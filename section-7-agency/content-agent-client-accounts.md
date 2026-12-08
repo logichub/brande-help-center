@@ -138,16 +138,11 @@ Use Regenerate when:
 
 ## Plan Limits on Recommendations
 
-Your plan determines how many recommendations per brand:
+Content Opportunities are available on the **Growth** and **Agency** plans, with no practical limit on recommendations per brand.
 
-- **Free Plan** — No recommendations
-- **Starter Plan** — Limited recommendations per brand (e.g., 5/month)
-- **Pro Plan** — Expanded recommendations per brand (e.g., 15/month)
-- **Agency Plan** — Unlimited recommendations per brand, per client brand
+On the Creator plan, the Content Opportunities page shows a **Premium Feature** card ("Upgrade your plan to unlock this feature and more") with an **Upgrade Now** button.
 
-If you hit your plan's recommendation limit, you see: "You've reached your monthly recommendation limit. Upgrade your plan to unlock more."
-
-Click **Upgrade Now** or regenerate next month.
+Recommendations don't refresh on a schedule. Once every current opportunity is marked done, **Load New Opportunities** generates the next set.
 
 ## Best Practices for Multi-Client Content Agent
 
