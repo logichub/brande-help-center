@@ -178,7 +178,7 @@ This helps you quickly navigate back to ongoing client work.
 ### Billing Card
 
 Shows your current subscription:
-- Plan name (Starter, Pro, Agency)
+- Plan name (Creator, Growth, or Agency)
 - Renewal date or trial status
 - Link to **Upgrade** or **Manage Billing**
 

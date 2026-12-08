@@ -145,7 +145,7 @@ Brand profile editing lives at **Brand Profile** (with adjacent pages for Brand 
 Navigate to **Account > My Plan** to view your subscription.
 
 Displays:
-- **Current Plan** — Starter, Pro, Agency, or Trial
+- **Current Plan** — Creator, Growth, or Agency
 - **Renewal Date** — When your subscription renews
 - **Features Included** — What's available at your plan level
 - **Upgrade Button** — Click to upgrade to a higher plan
