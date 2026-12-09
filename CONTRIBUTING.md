@@ -52,12 +52,16 @@ always approves.
 2. **Edit markdown files** in the section folders at the repo root
    (`section-0-mental-model/` … `section-11-campaign-studio/`, `troubleshooting/`)
 3. **Preview locally:** `npm install && npm run dev`
-4. **Push and open a PR** targeting `staging` (not `main`):
+4. **Run the pre-PR checks:** `npm run preflight`. `npm run build` does not catch dead links
+   (`ignoreDeadLinks: true`), so preflight checks links and anchors, images (missing, duplicate,
+   orphaned, other-section, no alt text), leftovers of removed pages, branch history (no `main`
+   commits, no `CNAME`) and internal files. The same check runs on every PR.
+5. **Push and open a PR** targeting `staging` (not `main`):
    ```bash
    git push -u origin feature/update-article-name
    ```
    `staging` is the default branch, so it is already the PR base — just confirm it
-5. **Review the markdown diff** in your PR before requesting a review
+6. **Review the markdown diff** in your PR before requesting a review
 
 ---
 
