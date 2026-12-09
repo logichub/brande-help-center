@@ -1,8 +1,6 @@
 # Image Sizes for Different Platforms
 
-Brande.ai generates every image in landscape (16:9), whichever template or channel you use. There is no size or aspect ratio setting, and Image Instructions don't change the dimensions.
-
-![Image Sizes for Different Platforms — Brande.ai](./images/include-images.jpg)
+Brande.ai generates images in landscape (16:9) by default, whichever template or channel you use. There is no size or aspect ratio setting in the app, and Image Instructions don't change the dimensions.
 
 ## Common platform formats
 
@@ -24,7 +22,7 @@ This table is general guidance about the platforms. It is not something Brande.a
 
 ## Compose for cropping
 
-If you plan to crop to square or portrait, say so in Image Instructions in terms of composition, for example: "Keep the subject in the centre, with nothing important near the edges." The image is still 16:9, but it will survive cropping better.
+If you plan to crop to square or portrait, say so in Image Instructions in terms of composition, for example: "Keep the subject in the centre, with nothing important near the edges." The image is still landscape, but it will survive cropping better.
 
 ## Related Topics
 

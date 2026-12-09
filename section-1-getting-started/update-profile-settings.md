@@ -34,8 +34,8 @@ Move through the steps and finish the wizard.
 ## How Updates Affect Your Content
 
 - New projects use your updated answers. Existing projects don't change.
-- Content Agent creates one set of recommendations per day, so changes show in the next day's set.
-- New competitor URLs are analyzed when saved and inform Content Agent. Existing Content Opportunities stay as they are until you use **Load New Opportunities**, which becomes available once all current ones are done.
+- Content Agent's dashboard recommendations are created once per day (UTC), the first time the dashboard is opened that day, so changes show in the next day's set.
+- Content Opportunities don't refresh on their own. Your changes are used the next time you click **Load New Opportunities**, which becomes available once all current opportunities are done.
 
 ## When to Update
 

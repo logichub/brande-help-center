@@ -9,7 +9,7 @@ Brande.ai can generate images alongside your written content. What an image look
 - **Your content.** Brande.ai writes a description for each image based on what the piece is about.
 - **Your Image Instructions.** Style, colours, subject and composition that you describe in your own words.
 
-Your brand logo, the files in your Brand Asset Vault and your brand profile are **not** applied to images automatically. If you want your brand colours or a particular visual style, describe them in Image Instructions.
+Your logo, the files in your Brand Asset Vault and your brand colours are never sent to the image generator. Only the written description of each image and your Image Instructions are. If you want specific colours or a style, describe them in Image Instructions.
 
 ## Which templates support images
 
@@ -18,7 +18,7 @@ Your brand logo, the files in your Brand Asset Vault and your brand profile are 
 - Instagram Carousel
 - Facebook Post
 - Facebook Thread Post
-- Long Form Content
+- Long Form Content (not available on the Creator plan)
 
 To turn images on, see [Include Images When Generating Content](/section-3-creating-content/include-images).
 
@@ -65,7 +65,7 @@ The Image Instructions field is only shown when you create the project, so use c
 ## Limits
 
 - Up to 10 images per generation.
-- Images are landscape (16:9). See [Image Sizes for Different Platforms](/section-4-visual-content/visual-content-platforms).
+- Images are generated in landscape (16:9) by default, and there is no setting for it in the app. See [Image Sizes for Different Platforms](/section-4-visual-content/visual-content-platforms).
 - If an image can't be generated, it is left out of the document. Ask for it again in chat.
 
 ## Related Topics

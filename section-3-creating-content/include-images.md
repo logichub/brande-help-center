@@ -25,7 +25,7 @@ On other templates, the **Include images** checkbox doesn't appear.
 4. Optional: describe the look you want in **Image Instructions**. If you leave it empty, Brande.ai chooses based on your content.
 5. Click **Generate Content**.
 
-Images appear inside your document as image blocks. They are landscape (16:9), with up to 10 per generation.
+Images appear inside your document as image blocks. They are landscape (16:9) by default, with up to 10 per generation.
 
 For advice on writing instructions, see [Generate On-Brand Images](/section-4-visual-content/generate-on-brand-images).
 

@@ -44,7 +44,7 @@ A few current, high-quality assets are more useful than many outdated ones.
 
 When your vault changes, Brande.ai re-analyzes your brand profile in the background. Assets are not attached to individual projects. To use a specific document in a project, add it to [Reference Materials](/section-1-getting-started/reference-materials) (available on Growth and Agency).
 
-Assets are not used in image generation. Uploading a logo or a colour palette doesn't change how images look.
+Images in the vault are read when your brand profile is analyzed, but assets are not used in image generation. Uploading a logo or a colour palette doesn't change how generated images look.
 
 ## Troubleshooting Asset Upload
 
