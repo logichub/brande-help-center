@@ -26,7 +26,7 @@ import { createHash } from 'crypto';
 import { execFileSync } from 'child_process';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const SKIP_DIRS = new Set(['node_modules', '.git', '.vitepress', '.github', 'docs', 'scripts', 'public', '_preview']);
+const SKIP_DIRS = new Set(['node_modules', '.git', '.claude', '.vitepress', '.github', 'docs', 'scripts', 'public', '_preview']);
 const NON_ARTICLES = new Set(['README.md', 'CONTRIBUTING.md', 'CLAUDE.md', 'TODO.md']);
 
 const args = process.argv.slice(2);
@@ -40,7 +40,7 @@ const warn = (check, msg) => warnings.push(`[${check}] ${msg}`);
 
 const git = (...a) => {
   try {
-    return execFileSync('git', a, { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+    return execFileSync('git', ['-c', 'core.quotepath=off', ...a], { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
   } catch {
     return null;
   }
@@ -61,7 +61,7 @@ if (mergeBase) {
   }
   for (const f of (git('ls-files', '--others', '--exclude-standard') || '').split('\n').filter(Boolean)) changed.add(f);
 } else {
-  warn('branch', `Base ref ${BASE} not found (run "git fetch"); diff-scoped checks are skipped and all findings are warnings.`);
+  fail('branch', `base ref ${BASE} not found (run "git fetch"); nothing can be compared against it.`);
 }
 const isChanged = (p) => changed.has(toPosix(p));
 const report = (check, file, msg) => (isChanged(file) ? fail : warn)(check, `${file}: ${msg}`);
@@ -78,14 +78,15 @@ function walk(dir, out = []) {
 }
 const articles = walk(ROOT);
 const read = (rel) => readFileSync(join(ROOT, rel), 'utf8');
-const stripCode = (s) => s.replace(/```[\s\S]*?```/g, (m) => m.replace(/[^\n]/g, ' ')).replace(/`[^`\n]*`/g, (m) => ' '.repeat(m.length));
+const stripFences = (s) => s.replace(/(```|~~~)[\s\S]*?\1/g, (m) => m.replace(/[^\n]/g, ' '));
+const stripCode = (s) => stripFences(s).replace(/`[^`\n]*`/g, (m) => ' '.repeat(m.length));
 
 // ---------- link resolution ----------
 function slugify(text) {
   return text
     .replace(/\{#[^}]+\}\s*$/, '')
     .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
-    .replace(/[*_`]/g, '')
+    .replace(/[*`]/g, '')
     .normalize('NFKD').replace(/[̀-ͯ]/g, '')
     .replace(/[\s~`!@#$%^&*()\-_+=[\]{}|\\;:"'<>,.?/]+/g, '-')
     .replace(/-{2,}/g, '-').replace(/^-+|-+$/g, '')
@@ -96,7 +97,7 @@ const anchorCache = new Map();
 function anchorsOf(rel) {
   if (!anchorCache.has(rel)) {
     const set = new Set();
-    for (const line of stripCode(read(rel)).split('\n')) {
+    for (const line of stripFences(read(rel)).split('\n')) {
       const m = line.match(/^#{1,6}\s+(.*)$/);
       if (!m) continue;
       set.add(slugify(m[1]));
@@ -108,14 +109,21 @@ function anchorsOf(rel) {
   return anchorCache.get(rel);
 }
 /** Resolve an href to a file in the repo (md page or static asset). Returns rel path or null. */
-function resolveTarget(href, fromRel) {
+function candidatesFor(href, fromRel) {
   let p = href.split('?')[0];
   const base = p.startsWith('/') ? p.slice(1) : posix.join(posix.dirname(fromRel), p);
   const clean = posix.normalize(base).replace(/\/$/, '');
-  if (clean.startsWith('..')) return null;
-  const candidates = [clean, `${clean}.md`, `${clean}/index.md`, clean === '.' || clean === '' ? 'index.md' : null, `public/${clean}`]
+  if (clean.startsWith('..')) return [];
+  return [clean, `${clean}.md`, `${clean}/index.md`, clean === '.' || clean === '' ? 'index.md' : null, `public/${clean}`]
     .filter(Boolean);
-  return candidates.find((c) => existsSync(join(ROOT, c)) && statSync(join(ROOT, c)).isFile()) || null;
+}
+function resolveTarget(href, fromRel) {
+  return candidatesFor(href, fromRel).find((c) => existsSync(join(ROOT, c)) && statSync(join(ROOT, c)).isFile()) || null;
+}
+/** Report an unresolved href: always an error if this branch deleted or renamed its target. */
+function reportMissing(check, href, fromRel, msg) {
+  if (candidatesFor(href.split('#')[0], fromRel).some((c) => removed.includes(c))) fail(check, `${fromRel}: ${msg} (deleted or renamed by this branch)`);
+  else report(check, fromRel, msg);
 }
 function checkHref(href, fromRel, label) {
   if (/^(https?:|mailto:|tel:|data:|#?$)/.test(href)) {
@@ -127,7 +135,7 @@ function checkHref(href, fromRel, label) {
   }
   const [path, anchor] = href.split('#');
   const target = path ? resolveTarget(path, fromRel) : fromRel;
-  if (!target) return report('links', fromRel, `${label} ${href} does not resolve`);
+  if (!target) return reportMissing('links', href, fromRel, `${label} ${href} does not resolve`);
   if (anchor && target.endsWith('.md') && !anchorsOf(target).has(anchor)) {
     warn('links', `${fromRel}: anchor #${anchor} not found in ${target} (check the heading text)`);
   }
@@ -160,7 +168,7 @@ for (const rel of articles) {
     }
     if (/^(https?:|data:)/.test(r.href)) continue;
     const target = resolveTarget(r.href, rel);
-    if (!target) { report('images', rel, `image ${r.href} does not exist`); continue; }
+    if (!target) { reportMissing('images', r.href, rel, `image ${r.href} does not exist`); continue; }
     if (!imageRefs.has(target)) imageRefs.set(target, new Set());
     imageRefs.get(target).add(rel);
     if (!articleImages.has(rel)) articleImages.set(rel, new Set());
@@ -306,12 +314,17 @@ if (mergeBase) {
     [/\bthe AI\b/, '"the AI" (say "Brande.ai")'],
   ];
   const diff = git('diff', '-U0', mergeBase, '--', '*.md') || '';
+  const added = []; // [file, line]
   let file = null;
   for (const line of diff.split('\n')) {
     if (line.startsWith('+++ b/')) file = line.slice(6);
-    else if (line.startsWith('+') && !line.startsWith('+++') && file && !NON_ARTICLES.has(file)) {
-      for (const [re, why] of patterns) if (re.test(line)) warn('vocab', `${file}: ${why}: ${line.slice(1).trim().slice(0, 90)}`);
-    }
+    else if (line.startsWith('+') && !line.startsWith('+++') && file && !NON_ARTICLES.has(file)) added.push([file, line.slice(1)]);
+  }
+  // git diff omits untracked files, so every line of a new article counts as added
+  const untracked = new Set((git('ls-files', '--others', '--exclude-standard') || '').split('\n'));
+  for (const f of articles.filter((a) => untracked.has(a))) for (const line of read(f).split('\n')) added.push([f, line]);
+  for (const [f, line] of added) {
+    for (const [re, why] of patterns) if (re.test(line)) warn('vocab', `${f}: ${why}: ${line.trim().slice(0, 90)}`);
   }
 }
 
