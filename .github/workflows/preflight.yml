@@ -1,0 +1,35 @@
+name: Preflight
+
+# Checks that `npm run build` cannot make (VitePress runs with ignoreDeadLinks: true):
+# links and anchors, images, removed-page leftovers, branch hygiene and internal files.
+# Findings in files the PR touches fail the check; pre-existing ones are warnings.
+
+on:
+  pull_request:
+    branches: [staging, main]
+
+permissions:
+  contents: read
+
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR head
+        uses: actions/checkout@v4
+        with:
+          # Check the branch itself, not GitHub's synthetic merge commit
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+
+      - name: Fetch base branches
+        run: |
+          git fetch origin staging main
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Run preflight
+        run: node scripts/preflight.js --base origin/${{ github.base_ref }}

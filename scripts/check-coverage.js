@@ -25,6 +25,7 @@ const SECTION_FOLDERS = [
   'section-8-dashboard',
   'section-9-account',
   'section-10-help',
+  'section-11-campaign-studio',
   'troubleshooting',
 ];
 
