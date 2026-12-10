@@ -1,6 +1,6 @@
 # Complete Your Brand Profile Step by Step
 
-Your brand's DNA determines the quality of every recommendation, every piece of content, and every image Brande.ai generates.
+Your brand's DNA determines the quality of every recommendation and every piece of content Brande.ai generates.
 
 ![Complete Your Brand Profile Step by Step — Brande.ai](./images/complete-brand-profile.jpg)
 
@@ -23,13 +23,11 @@ When you provide clear, specific answers to onboarding questions, Brande.ai:
 - Extracts your actual brand voice (not AI-invented voice)
 - Understands your specific audience triggers
 - Recommends content aligned with real business goals
-- Generates images that match your visual identity
 - Avoids costly revisions and rejections
 
 When answers are vague, generic, or incomplete:
 - Output feels corporate and inauthentic
 - Content misses your audience's pain points
-- Image generation doesn't match your brand
 - You waste time editing instead of publishing
 
 The onboarding wizard lives at `/onboard` and walks you through seven steps over about 15 minutes.

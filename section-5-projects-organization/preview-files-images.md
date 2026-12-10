@@ -49,4 +49,4 @@ To see how your project looks when exported or published:
 
 - [Generate On-Brand Images](/section-4-visual-content/generate-on-brand-images)
 - [Export Content to DOCX or PDF](/section-5-projects-organization/export-content)
-- [Create Visual Content for Different Platforms](/section-4-visual-content/visual-content-platforms)
+- [Image Sizes for Different Platforms](/section-4-visual-content/visual-content-platforms)

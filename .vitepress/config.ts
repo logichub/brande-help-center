@@ -240,16 +240,8 @@ export default defineConfig({
             link: "/section-4-visual-content/generate-on-brand-images",
           },
           {
-            text: "Customize Image Style",
-            link: "/section-4-visual-content/customize-image-style",
-          },
-          {
-            text: "Visuals for Different Platforms",
+            text: "Image Sizes for Platforms",
             link: "/section-4-visual-content/visual-content-platforms",
-          },
-          {
-            text: "Maintain Visual Consistency",
-            link: "/section-4-visual-content/maintain-visual-consistency",
           },
         ],
       },

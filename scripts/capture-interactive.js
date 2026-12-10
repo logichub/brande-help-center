@@ -258,22 +258,10 @@ const ARTICLES = [
     instructions: 'Open a project → show image generation panel or image output in editor.',
   },
   {
-    slug: 'customize-image-style',
-    folder: 'section-4-visual-content',
-    startUrl: '/',
-    instructions: 'Open a project → show image style controls (style picker, aspect ratio, dimensions).',
-  },
-  {
     slug: 'visual-content-platforms',
     folder: 'section-4-visual-content',
     startUrl: '/',
     instructions: 'Alt+N → search "social" or "image" → show visual/social template results.',
-  },
-  {
-    slug: 'maintain-visual-consistency',
-    folder: 'section-4-visual-content',
-    startUrl: '/account/brand-voice/',
-    instructions: 'Brand Voice Analyzer or visual style section.',
   },
 
   // ── Section 5: Projects & Organization ───────────────────────────────────

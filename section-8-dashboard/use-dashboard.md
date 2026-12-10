@@ -72,7 +72,7 @@ Create a new voice profile for this brand if you manage multiple tones or person
 Upload brand examples, blog posts, videos, or documents to improve Brand DNA.
 
 **New Brand Asset**
-Store logos, brand guidelines, color palettes, or visual standards.
+Store brand guidelines, company documents, images, and links.
 
 These buttons are shortcuts. You can also access these features from the Account sidebar.
 
@@ -179,7 +179,7 @@ This helps you organize work by campaign, client, channel, or time period.
 ## Billing Card
 
 Shows your subscription status:
-- **Plan name** — Your current plan (Starter, Pro, Agency)
+- **Plan name** — Your current plan (Creator, Growth, or Agency)
 - **Renewal date** — When your subscription renews
 - **Trial status** — If you're in a trial, how many days remaining
 - **Upgrade link** — Click to upgrade plans

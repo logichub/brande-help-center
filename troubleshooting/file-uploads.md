@@ -30,7 +30,7 @@
 
 - **Verify actual file size** — Some tools show incorrect sizes
 - **Try a different file format** — Convert PDF to DOCX or vice versa
-- **Contact support** — We can manually increase limits for enterprise plans
+- **Contact support** — If a file you need keeps failing, ask support for help
 
 ---
 

@@ -87,12 +87,12 @@ When you switch to a brand, all Account sidebar options apply to _that brand onl
 - **Content Reference** — Add examples and assets for that brand
 - **Snippets** — Create reusable text blocks for that brand
 - **Custom Fields** — Configure project metadata for that brand
+- **API Keys** — Keys belong to the brand you create them in
+- **Checklist Templates** — Templates belong to one brand (Agency plan)
 
-Global workspace settings that apply across all brands:
+Settings that apply across all brands:
 
 - **My Plan** — Your subscription level (shared across all brands)
-- **API Keys** — Workspace-level API keys (not brand-specific)
-- **Checklist Templates** — Reusable across all brands
 
 ## Content Calendar Across Brands
 
@@ -117,7 +117,7 @@ There is no agency-wide "all-brands" calendar today. The Content Calendar always
 Pin favorite brands to the top of the Brands dropdown for quick switching. Use a consistent naming convention: "Client: Brand Name" or "2024-ClientName" for easy scanning.
 
 **Use Checklists Across Brands**
-Create checklist templates in your workspace that apply to every brand. Assign the same approval checklist to every project, every client.
+Checklist templates belong to one brand. To use the same checklist for each client, create it in each brand, then apply it to that brand's projects (Agency plan).
 
 **Consistency Without Duplication**
 Use Snippets (reusable text blocks) to maintain consistent messaging across brands. Create a snippet for your CTA, your company name, your value prop. Reuse it across all clients.

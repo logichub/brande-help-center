@@ -55,7 +55,7 @@ Use the Brand Voice dropdown to choose which voice profile to use. Your selectio
 Check "Include images" to generate accompanying visuals. If enabled, an Image Instructions text area appears below.
 
 **Add image instructions** (when enabled):
-Describe the visual style, composition, or subject matter you want. Example: "Bold, flat design with bright colors and modern sans-serif typography." Leave blank to use default image generation based on Brand DNA.
+Describe the style, colours, composition, or subject matter you want. Example: "Bold, flat design with bright colours and simple shapes." Leave blank and Brande.ai chooses based on your content.
 
 **Choose reference material** (if needed):
 Some templates allow you to select source material or previous projects to reference for context.
@@ -84,7 +84,7 @@ If you manage multiple voices within one brand, always select the appropriate vo
 As you create more projects, organize them into folders by campaign, channel, or date. This makes finding past work and collaborating with team members easier.
 
 **Tip 5: Save images with intent**
-If your template supports images, use Image Instructions to specify visual alignment with your brand identity. Generic image instructions produce generic visuals.
+If your template supports images, use Image Instructions to describe your brand colours and visual style. They are not applied automatically.
 
 ## Related Topics
 

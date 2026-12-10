@@ -37,7 +37,7 @@ Brand DNA includes:
 - Your brand assets (documents, links, videos, images)
 - Your brand voice (tone, storytelling style, emotional patterns)
 
-Once set up, this information becomes the **single source of truth** used across all content and images.
+Once set up, this information becomes the **single source of truth** used across your content.
 
 You do not re-explain your brand every time you create content.
 
@@ -84,7 +84,7 @@ Once you select a brief or start a project, Brande.ai generates content that:
 This includes:
 
 - Written content (posts, pages, threads, long-form)
-- Visual content (on-brand images generated alongside text)
+- Visual content (images generated alongside text on [supported templates](/section-3-creating-content/include-images))
 
 You are not prompting an AI.
 
