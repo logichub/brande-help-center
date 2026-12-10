@@ -55,7 +55,7 @@ features:
       width: 48
       height: 48
     title: Visual Content
-    details: Generate on-brand images and maintain visual consistency.
+    details: Generate images with your content and prepare them for each platform.
     link: /section-4-visual-content/generate-on-brand-images
   - icon:
       light: /icons/Projects-Organization-Light.svg

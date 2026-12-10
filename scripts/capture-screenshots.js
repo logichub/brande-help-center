@@ -484,28 +484,12 @@ function articles(ctx) {
     },
     {
       section: 'visual-content',
-      slug: 'customize-image-style',
-      action: async (page) => {
-        await openNewProjectDialog(page);
-      },
-    },
-    {
-      section: 'visual-content',
       slug: 'visual-content-platforms',
       action: async (page) => {
         await openNewProjectDialog(page);
         await waitFor(page, '[data-testid="project-type-search-input"]', 5000);
         await page.fill('[data-testid="project-type-search-input"]', 'social').catch(() => {});
         await settle(page, 1000);
-      },
-    },
-    {
-      section: 'visual-content',
-      slug: 'maintain-visual-consistency',
-      action: async (page) => {
-        await goto(page, '/account/brand-voice');
-        await waitFor(page, 'main');
-        await settle(page, 2000);
       },
     },
 
