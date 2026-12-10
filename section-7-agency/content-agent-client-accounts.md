@@ -5,7 +5,7 @@ Each client brand has its own Content Agent that generates personalized recommen
 ![Use Content Agent Across Client Accounts — Brande.ai](./images/content-agent-client-accounts.jpg)
 
 
-Switch brands, and Content Agent instantly generates a new set of topic recommendations tailored to that brand's specific DNA, audience, and objectives.
+Switch brands, and the dashboard shows that brand's own recommendations, built from its Brand DNA, audience, and objectives. Each brand gets one set per day (UTC), created the first time its dashboard is opened that day.
 
 ## How Content Agent Works Per Brand
 
@@ -66,10 +66,6 @@ Content Agent generates recommendations based on:
 - Email recommendations only appear if Email is a selected channel
 - LinkedIn recommendations only appear if LinkedIn is selected
 
-**Plan Level**
-- Some plans limit recommendation frequency or count
-- Agency Plan provides unlimited recommendations per brand
-
 ## Example: Cross-Client Recommendations
 
 Let's say you manage three agencies clients:
@@ -118,31 +114,33 @@ Once you see a recommendation for a specific brand:
 
 The content is created within that brand's project library and uses that brand's Brand DNA for generation.
 
-When you click **Customize Content** on a recommendation, Brande.ai pre-fills the variable dialog using the recommendation's brief, then opens the standard project-creation flow. You can edit any field before clicking **Generate**.
+When you click **Customize Content** on a recommendation, Brande.ai pre-fills the variable dialog using the recommendation's brief, then opens the standard project-creation flow. You can edit any field before clicking **Generate Content**.
 
-## Regenerating Recommendations Per Brand
+## Loading New Opportunities Per Brand
 
-To generate fresh recommendations for a specific brand:
+Content Opportunities are kept per brand, and new ones are loaded on demand:
 
 1. Switch to that brand (click profile icon > select brand)
 2. Open Account sidebar > **Content Opportunities**
-3. Click the **"Regenerate"** button
-4. Content Agent analyzes that brand's DNA and generates new recommendations
+3. Mark the opportunities on the page as **Done**
+4. Click **Load New Opportunities**. The button is enabled only once every opportunity on the page is done; until then its tooltip reads "Complete all opportunities to load new ones"
 
-Regeneration is instantaneous and does not affect other brands' recommendations.
+Loading new opportunities for one brand doesn't affect other brands.
 
-Use Regenerate when:
-- You just updated a client's Brand Profile and want to see new recommendations
-- You've completed most recommendations and need fresh ideas
+Load new opportunities when:
+- You just updated a client's Brand Profile and want opportunities that reflect it
+- You've worked through the current set and need fresh ideas
 - You want to explore different content angles for a brand
+
+The Content Agent widget on the dashboard works differently: it creates one set of recommendations per brand per day (UTC), the first time the dashboard is opened that day, and has no button.
 
 ## Plan Limits on Recommendations
 
 Content Opportunities are available on the **Growth** and **Agency** plans, with no practical limit on recommendations per brand.
 
-On the Creator plan, the Content Opportunities page shows a **Premium Feature** card ("Upgrade your plan to unlock this feature and more") with an **Upgrade Now** button.
+On the Creator plan, the Content Opportunities page shows a **Premium Feature** card ("Upgrade your plan to unlock this feature and more") with an **Upgrade Now** button. If you don't own the brand, the card says "Contact your brand admin to upgrade the plan" instead.
 
-Recommendations don't refresh on a schedule. Once every current opportunity is marked done, **Load New Opportunities** generates the next set.
+Opportunities don't refresh on a schedule. Once every opportunity on the page is marked done, **Load New Opportunities** generates the next set.
 
 ## Best Practices for Multi-Client Content Agent
 
@@ -170,13 +168,13 @@ Use this insight to update Brand DNA (if the recommendation was off-brand) or re
 
 ## Troubleshooting
 
-**Q: A brand shows "No recommendations available" on the dashboard.**
-A: This happens if:
-- The brand's Brand Profile is incomplete (missing objectives, audience, or channels)
-- The brand's plan doesn't include recommendations
-- The daily generation hasn't run yet for that brand's time zone
+**Q: A brand shows no recommendations on the dashboard.**
+A: The Content Agent widget shows a notice instead of recommendations when:
+- Your subscription is still in the trial period
+- The brand hasn't finished onboarding
+- No content distribution channels are selected for the brand
 
-Complete the Brand Profile and check your subscription plan.
+Finish onboarding and select at least one channel in the brand's profile. The plan doesn't affect the dashboard widget.
 
 **Q: Content Agent gives the same recommendations for two different brands.**
 A: This usually means the two brands have similar Brand DNA. Review their profiles:
@@ -187,7 +185,7 @@ A: This usually means the two brands have similar Brand DNA. Review their profil
 If the brands are similar, similar recommendations may be appropriate. If they should be different, update the Brand Profile to clarify differentiation.
 
 **Q: Can I delete recommendations I don't like?**
-A: Recommendations only support a binary done/pending status today. There is no "not relevant" or hard-delete action — mark unwanted recommendations as **Done** to clear them from the active list, then regenerate to load fresh ones.
+A: Recommendations only support a binary done/pending status today. There is no "not relevant" or hard-delete action — mark unwanted recommendations as **Done** to clear them from the active list, then click **Load New Opportunities**.
 
 ## Related Topics
 

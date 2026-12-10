@@ -117,7 +117,7 @@ There is no agency-wide "all-brands" calendar today. The Content Calendar always
 Pin favorite brands to the top of the Brands dropdown for quick switching. Use a consistent naming convention: "Client: Brand Name" or "2024-ClientName" for easy scanning.
 
 **Use Checklists Across Brands**
-Create checklist templates in your workspace that apply to every brand. Assign the same approval checklist to every project, every client.
+Checklist templates belong to one brand. To use the same checklist for each client, create it in each brand, then apply it to that brand's projects (Agency plan).
 
 **Consistency Without Duplication**
 Use Snippets (reusable text blocks) to maintain consistent messaging across brands. Create a snippet for your CTA, your company name, your value prop. Reuse it across all clients.

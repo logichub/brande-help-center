@@ -181,13 +181,15 @@ Each voice is brand-specific.
 
 ## Content Opportunities
 
-Navigate to **Account > Content Opportunities** to view all Content Agent recommendations for the current brand.
+Navigate to **Account > Content Opportunities** to view the saved content opportunities for the current brand. The Content Agent widget on the dashboard is separate; see [Use the Dashboard](/section-8-dashboard/use-dashboard).
 
 Displays:
-- All past and pending recommendations
+- All past and pending opportunities
 - Status (Pending, Done)
-- Regenerate button to force new recommendations
-- Pagination (10 recommendations per page)
+- **Load New Opportunities** button, enabled once every opportunity on the page is marked done
+- Pagination (10 opportunities per page)
+
+Available on the Growth and Agency plans. On Creator the page shows a **Premium Feature** card.
 
 ## Snippets
 

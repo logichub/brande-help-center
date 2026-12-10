@@ -107,4 +107,4 @@ If you've tried all troubleshooting steps:
    - Attach screenshot if helpful
 
 3. **Account issues**
-   - For security issues (password reset, locked account), see [Account and Login Issues](/troubleshooting/account-login) or email support@brande.ai
+   - For security issues (password reset, locked account), see [Account and Login Issues](/troubleshooting/account-login)
