@@ -109,7 +109,7 @@ Navigate to: **Account > Settings**
 Navigate to: **Account > My Plan**
 
 View your current subscription:
-- Plan name (Starter, Pro, Agency)
+- Plan name (Creator, Growth, or Agency)
 - Renewal date
 - Features included at your plan level
 - Upgrade option

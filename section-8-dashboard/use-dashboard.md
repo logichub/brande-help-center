@@ -179,7 +179,7 @@ This helps you organize work by campaign, client, channel, or time period.
 ## Billing Card
 
 Shows your subscription status:
-- **Plan name** — Your current plan (Starter, Pro, Agency)
+- **Plan name** — Your current plan (Creator, Growth, or Agency)
 - **Renewal date** — When your subscription renews
 - **Trial status** — If you're in a trial, how many days remaining
 - **Upgrade link** — Click to upgrade plans

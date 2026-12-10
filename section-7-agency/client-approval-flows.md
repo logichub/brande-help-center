@@ -101,17 +101,9 @@ The approval history logs both rejections and re-approvals, giving you a complet
 
 ## Plan Gating: Approval Workflows
 
-Client approval flows require the **project_approval** plan feature.
+Client approval flows are available on the **Growth** and **Agency** plans.
 
-Check your subscription:
-- **Free Plan** — No approval workflows
-- **Starter Plan** — Approval workflows available
-- **Pro Plan** — Approval workflows available
-- **Agency Plan** — Approval workflows available (unlimited collaborators)
-
-If you're on a plan that doesn't support approvals, you see: "Premium Feature: Upgrade your plan to unlock client approval workflows and more"
-
-Click **Upgrade Now** to access this feature.
+On the Creator plan, the approve and reject controls aren't shown in the project. There is no upgrade prompt for this feature; the buttons simply don't appear. To check your plan, go to **Account** → **My Plan**.
 
 ## Best Practices for Approval Flows
 

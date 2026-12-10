@@ -7,7 +7,7 @@ Content quality scales through process, not talent.
 
 Checklist Templates lock in your service delivery process—the steps you take to produce on-brand, client-approved, publication-ready content every single time.
 
-Create once. Assign to every project across all clients. Watch quality and speed improve together.
+Create once per brand, then apply it to that brand's projects. Watch quality and speed improve together.
 
 ## What's a Checklist Template?
 
@@ -115,18 +115,11 @@ Checklists do **not** hard-block project status transitions in Brande.ai today. 
 
 ## Plan Gating: Checklist Templates
 
-Checklist Templates are gated behind plan levels.
+Checklist Templates are available on the **Agency** plan only.
 
-- **Free Plan** — No checklist templates
-- **Starter Plan** — Limited templates (e.g., 3 templates)
-- **Pro Plan** — Expanded templates (e.g., 10 templates)
-- **Agency Plan** — Unlimited checklist templates
+On the Creator and Growth plans, the Checklist Templates page shows a **Premium Feature** card ("Upgrade your plan to unlock this feature and more") with an **Upgrade Now** button, and in the project Tasks dialog the disabled control shows "Upgrade your plan to use checklist templates" on hover. If you don't own the brand, the card says "Contact your brand admin to upgrade the plan" instead of offering an upgrade.
 
 Check your plan: Account sidebar > **My Plan**
-
-If you need more templates than your plan allows, you see: "Premium Feature: Upgrade your plan to unlock additional checklist templates"
-
-Click **Upgrade Now** to access unlimited templates.
 
 ## Edit Existing Checklists
 
