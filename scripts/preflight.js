@@ -77,7 +77,9 @@ function walk(dir, out = []) {
   return out;
 }
 const articles = walk(ROOT);
-const read = (rel) => readFileSync(join(ROOT, rel), 'utf8');
+// Normalise line endings: on a Windows checkout with core.autocrlf the files carry CRLF, and
+// `.*$` never matches a line that ends in \r, so every heading (and so every anchor) went missing.
+const read = (rel) => readFileSync(join(ROOT, rel), 'utf8').replace(/\r\n?/g, '\n');
 const stripFences = (s) => s.replace(/(```|~~~)[\s\S]*?\1/g, (m) => m.replace(/[^\n]/g, ' '));
 const stripCode = (s) => stripFences(s).replace(/`[^`\n]*`/g, (m) => ' '.repeat(m.length));
 
