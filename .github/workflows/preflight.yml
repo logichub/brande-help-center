@@ -31,5 +31,14 @@ jobs:
         with:
           node-version: 24
 
+      - name: Use the base branch's script when this branch predates it
+        # A branch cut before the check existed has no scripts/preflight.js, and the run
+        # fails with "Cannot find module" instead of checking anything (PR #33).
+        run: |
+          if [ ! -f scripts/preflight.js ]; then
+            git show origin/${{ github.base_ref }}:scripts/preflight.js > scripts/preflight.js
+            echo "scripts/preflight.js taken from origin/${{ github.base_ref }}"
+          fi
+
       - name: Run preflight
         run: node scripts/preflight.js --base origin/${{ github.base_ref }}
